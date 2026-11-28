@@ -11,7 +11,7 @@
 | Skill | Level | Evidence | Relevant Tracks |
 | :--- | :--- | :--- | :--- |
 | Python | Project-Proven | [SmartWrite](https://github.com/hananmd/SmartWrite), [VitalWatch](https://github.com/hananmd/VitalWatch), [MarkItDown PWA](https://github.com/hananmd/markitdown), [ML Opsidian: Genesis](https://github.com/hananmd/ML-opsidian-genesis), [Chord & Kademlia DHT](https://github.com/hananmd/chord-kademlia), [Screen Recorder](https://github.com/hananmd/Screen_recorder) | SWE, AI, DevOps |
-| C | Project-Proven | [Maze of UCSC](https://github.com/hananmd/MAZE-PROJECT) (`SCS1301` — pure C, BFS, file I/O) | SWE |
+| C | Project-Proven | [Multilevel Queue Scheduler](https://github.com/hananmd/MultiLevelQueue) (solo OS scheduler, linked lists), [Maze of UCSC](https://github.com/hananmd/MAZE-PROJECT) (`SCS1301` — pure C, BFS, file I/O) | SWE |
 | TypeScript | Project-Proven | [MarkItDown PWA](https://github.com/hananmd/markitdown), [AI Chatbot](https://github.com/hananmd/chatbot) | SWE, AI |
 | JavaScript | Project-Proven | [SmartWrite](https://github.com/hananmd/SmartWrite) (PWA & Chrome extension), [MarkItDown PWA](https://github.com/hananmd/markitdown) (Service Worker) | SWE, AI |
 | SQL | Project-Proven | [SmartWrite](https://github.com/hananmd/SmartWrite), [VitalWatch](https://github.com/hananmd/VitalWatch), [AI Chatbot](https://github.com/hananmd/chatbot), Google *Tools of the Trade: Linux and SQL* (`6O9TEYI77FMR`) | SWE, AI, DevOps |
@@ -28,8 +28,8 @@
 | PostgreSQL | Project-Proven | [SmartWrite](https://github.com/hananmd/SmartWrite), [VitalWatch](https://github.com/hananmd/VitalWatch), [AI Chatbot](https://github.com/hananmd/chatbot) | SWE, AI |
 | SQLAlchemy & Alembic | Project-Proven | [VitalWatch](https://github.com/hananmd/VitalWatch) (relational models and migrations) | SWE |
 | React, Vite & Tailwind CSS | Project-Proven | [MarkItDown PWA](https://github.com/hananmd/markitdown) (React 19 + TypeScript + Vite PWA) | SWE |
-| Next.js | Project-Proven | [AI Chatbot](https://github.com/hananmd/chatbot) ([Live](https://chatbot-hanan-md.vercel.app)) | SWE, AI |
-| Node.js | Hands-On / Coursework | JavaScript/TypeScript web tooling and backend ecosystem | SWE |
+| Next.js | Learning | Used in [AI Chatbot](https://github.com/hananmd/chatbot) ([Live](https://chatbot-hanan-md.vercel.app)); still learning fundamentals — omit from CV skill lists | SWE, AI |
+| Node.js | Learning | Basic JavaScript/TypeScript tooling exposure; still learning properly — omit from CV skill lists | SWE |
 | Networking, UDP & Distributed Systems | Project-Proven | [Chord & Kademlia DHT](https://github.com/hananmd/chord-kademlia), Google *Connect and Protect: Networks and Network Security* (`U0TB2V40BAN2`) | SWE, DevOps |
 
 ## AI, Machine Learning & LLM Engineering

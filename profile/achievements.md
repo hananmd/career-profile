@@ -11,6 +11,7 @@
 
 ## Leadership & Community
 
+- **Finance Team Member, CSSL Club, University of Colombo** — Supporting club financial coordination and operations.
 - **Student Union Member, UCSC** — Contributing to student coordination and university activities.
 - **Design Team Member, Rotaract Club, University of Colombo** — Supported the Portfolio Website Workshop (November 2025).
 - **IEEE Sri Lanka Section** — Active participant in technical events.
