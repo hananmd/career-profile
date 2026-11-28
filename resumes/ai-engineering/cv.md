@@ -4,7 +4,7 @@ Colombo, Sri Lanka | hananmdofficials@gmail.com | [GitHub](https://github.com/ha
 
 ## Summary
 
-Second-year Computer Science undergraduate at the University of Colombo School of Computing (GPA: 3.8/4.0) with hands-on experience building and deploying LLM-powered web applications, machine learning model-serving pipelines, and document-parsing services using Python, FastAPI, TypeScript, and PostgreSQL. Focused on reliable AI application engineering, API integration, and automated testing.
+Second-year Computer Science undergraduate at the University of Colombo School of Computing (GPA: 3.8/4.0) with hands-on experience building and deploying LLM-powered web applications, document-parsing pipelines, and containerized ML model-serving APIs using Python, FastAPI, TypeScript, and PostgreSQL. Focused on reliable AI application engineering, API integration, and automated testing.
 
 ## Education
 
@@ -15,7 +15,7 @@ Year 2, Semester I | Expected Graduation: 2028 | GPA: 3.8/4.0
 ## Technical Skills
 
 - **Languages:** Python, TypeScript, JavaScript, SQL
-- **AI / ML & LLM Stack:** LLM APIs (Groq / Llama 3.3 70B, Vercel AI SDK), XGBoost, LightGBM, Microsoft MarkItDown, scikit-learn, PyTorch, MLflow, Azure Custom Vision, Agentic Workflows *(coursework)*
+- **AI / ML & LLM Stack:** LLM APIs (Groq / Llama 3.3 70B, Vercel AI SDK), Microsoft MarkItDown, scikit-learn, Azure Custom Vision, Agentic Workflows *(coursework)*
 - **Backend & Data:** FastAPI, REST APIs, Async Programming, PostgreSQL
 - **Testing & Deployment:** Pytest, HTTPX, Docker, GitHub Actions, Render, Vercel, Git
 
@@ -27,9 +27,9 @@ Year 2, Semester I | Expected Graduation: 2028 | GPA: 3.8/4.0
 - Designed asynchronous FastAPI REST APIs with JWT authentication, Fernet-encrypted correction history in PostgreSQL, and exponential-backoff retry handling for external LLM API rate limits.
 - Wrote 55 automated tests and deployed the production backend on Render.
 
-### ML Opsidian: Genesis — IEEE UCSC ML Competition 2026 | Python, FastAPI, XGBoost, LightGBM, Docker, GitHub Actions
+### ML Opsidian: Genesis — IEEE UCSC ML Competition 2026 | Python, FastAPI, Docker, GitHub Actions, Render
 [GitHub](https://github.com/hananmd/ML-opsidian-genesis) | 2026
-- Collaborated in a four-person team to build an end-to-end ML pipeline serving XGBoost and LightGBM models through a containerized FastAPI inference service.
+- Collaborated in a four-person team on an end-to-end ML inference pipeline, integrating the team's tabular ML models into a containerized FastAPI serving service.
 - Owned infrastructure and integration: configured GitHub Actions CI/CD (linting, import checks, dependency caching), automated Render deployment, and a protected-`main` pull-request workflow.
 
 ### AI Chatbot | TypeScript, Vercel AI SDK, PostgreSQL, Vercel
