@@ -1,18 +1,19 @@
 # Education
 
-> Record formal degrees, relevant coursework, and verifiable academic honors.
+## Bachelor of Science in Computer Science
 
-## `[Degree Name, e.g., B.S. / B.Sc. in Computer Science]`
-
-- **Institution:** `[University Name]`
-- **Location:** `[City, Country]`
-- **Dates:** `[Start Month Year]` – `[Expected Graduation Month Year]`
-- **GPA / Standing:** `[Optional — include only if verifiable and relevant]`
+- **Institution:** University of Colombo School of Computing (UCSC)
+- **Location:** Colombo, Sri Lanka
+- **Current Standing:** Year 2, Semester I
+- **Expected Graduation:** 2028
+- **GPA:** 3.8 / 4.0
 - **Relevant Coursework:**
-  - `[e.g., Data Structures & Algorithms]`
-  - `[e.g., Operating Systems]`
-  - `[e.g., Database Management Systems]`
-  - `[e.g., Computer Networks]`
-  - `[e.g., Artificial Intelligence / Machine Learning]`
-- **Academic Activities / Honors:**
-  - `[Optional — e.g., Dean's List, CS Society, Teaching Assistant]`
+  - Programming Languages
+  - Middleware Architecture (`SCS2314`)
+  - Linear Algebra
+  - Calculus
+  - Statistics
+  - Computational Modeling
+- **University Involvement:**
+  - Student Union Member, UCSC
+  - Design Team Member, Rotaract Club, University of Colombo
