@@ -1,0 +1,25 @@
+# Local planning notes
+project_overview.txt
+
+# Private job application notes & local drafts
+job-evaluations/**/private/
+*.private.md
+*.local.md
+
+# Generated resume exports & build artifacts
+*.pdf
+*.docx
+dist/
+build/
+
+# Secrets & environment files
+.env
+.env.*
+*.key
+*.pem
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
