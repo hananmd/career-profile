@@ -38,11 +38,8 @@
 | :--- | :--- | :--- | :--- |
 | LLM APIs (Groq / Llama 3.3 70B, Vercel AI SDK) | Project-Proven | [SmartWrite](https://github.com/hananmd/SmartWrite), [AI Chatbot](https://github.com/hananmd/chatbot) | AI, SWE |
 | Document Parsing for AI Pipelines (Microsoft MarkItDown) | Project-Proven | [MarkItDown PWA](https://github.com/hananmd/markitdown) | AI, SWE |
-| XGBoost & LightGBM | Project-Proven | [ML Opsidian: Genesis](https://github.com/hananmd/ML-opsidian-genesis) (model serving pipeline) | AI |
 | Agentic Workflows | Hands-On / Coursework | Anthropic *Claude Academy: Building effective human-agent teams (beta)* (`502acbe7927e588dc01e1d6f95e8fdfa`) | AI |
 | scikit-learn | Hands-On / Coursework | Machine Learning Fundamentals (Kaggle) and ML coursework | AI |
-| PyTorch | Hands-On / Coursework | ML coursework and practice | AI |
-| MLflow | Hands-On / Coursework | ML experiment tracking practice | AI, DevOps |
 | Microsoft Azure Custom Vision | Hands-On / Coursework | Cloud AI Image Classifier on Microsoft Azure Custom Vision | AI, DevOps |
 
 ## DevOps, Cloud & Security

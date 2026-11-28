@@ -64,4 +64,6 @@
 
 ## 8. Tailored CV Draft Notes
 
-- `[Summary of tailored CV changes or link to local tailored draft]`
+- Keep the baseline CV in `resumes/<track>/cv.md` untouched unless a general improvement is warranted.
+- Save company-specific tailored CV drafts in a gitignored path such as `job-evaluations/<track>/private/<company>-<role>-cv.private.md`.
+- `[Summary of tailored adjustments made strictly from profile/]`

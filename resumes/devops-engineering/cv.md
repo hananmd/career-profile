@@ -23,7 +23,7 @@ Year 2, Semester I | Expected Graduation: 2028 | GPA: 3.8/4.0
 
 ### ML Opsidian: Genesis — IEEE UCSC ML Competition 2026 | Docker, GitHub Actions, Python, FastAPI, Render
 [GitHub](https://github.com/hananmd/ML-opsidian-genesis) | 2026
-- Owned infrastructure and integration for a four-person team serving XGBoost/LightGBM models via a containerized FastAPI service.
+- Owned infrastructure and integration for a four-person team serving tabular ML models via a containerized FastAPI service.
 - Built GitHub Actions CI/CD pipelines (linting, import checks, dependency caching), automated Render deployment, and enforced a protected-`main` pull-request workflow.
 
 ### VitalWatch — Multi-Tenant Healthcare Monitoring Platform | Docker, GitHub Actions, Python, FastAPI, PostgreSQL, Alembic
