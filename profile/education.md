@@ -15,5 +15,6 @@
   - Statistics
   - Computational Modeling
 - **University Involvement:**
+  - Finance Team Member, CSSL Club, University of Colombo
   - Student Union Member, UCSC
   - Design Team Member, Rotaract Club, University of Colombo

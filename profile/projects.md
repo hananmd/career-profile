@@ -129,6 +129,21 @@
 
 ---
 
+## Multilevel Queue CPU Scheduling Simulator (`MultiLevelQueue`)
+
+- **Role / Type:** Solo Project (100% independently implemented)
+- **Dates:** May 2026
+- **Target Tracks:** Software Engineering
+- **Tech Stack:** C (`gcc`), Linked Lists, Arrays, Operating Systems Scheduling
+- **Evidence:**
+  - Repository: https://github.com/hananmd/MultiLevelQueue
+- **Overview:** Pure C CPU scheduling simulator implementing 4 priority-based queues with a 20-unit inter-queue time slice across distinct preemptive and non-preemptive scheduling algorithms.
+- **Key Contributions & Technical Details:**
+  - Built a 4-level priority queue scheduler in pure C using linked-list queues: Q0 Round Robin (quantum = 10, preemptive), Q1 Shortest Job First (preemptive), Q2 Shortest Job First (non-preemptive), and Q3 First-Come, First-Served (non-preemptive).
+  - Implemented dynamic process arrival/priority handling, CPU idle-time skipping when queues are empty, real-time preemption and completion logging, and per-process plus average waiting-time and turnaround-time metrics.
+
+---
+
 ## Personal Technical Blog
 
 - **Role / Type:** Personal Project & Technical Writing
