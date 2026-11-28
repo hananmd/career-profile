@@ -39,8 +39,11 @@ career-profile/
 ├── templates/                         # Reusable Markdown templates
 │   ├── cv-template.md
 │   └── job-evaluation-template.md
+├── .markdownlint-cli2.jsonc           # Markdown lint rules for CVs and docs
+├── .lychee.toml                       # Link-checker configuration
 └── .github/
-    └── workflows/                     # Reserved for lightweight validation CI
+    └── workflows/
+        └── validate.yml               # Lightweight CI (lint, links, privacy)
 ```
 
 ## Core Workflows
@@ -60,6 +63,14 @@ career-profile/
 ## Privacy Policy
 
 This is a public repository. Only public contact information (GitHub, LinkedIn, portfolio, public email, and general location) is committed. Private contact details, secrets, and confidential job application notes are excluded via `.gitignore`.
+
+## Validation & CI
+
+Every pull request and push to `main` runs `.github/workflows/validate.yml`:
+
+- **Markdown Lint (`markdownlint-cli2`):** Enforces clean, consistent Markdown formatting across profile files, CVs, and docs.
+- **Broken Link Check (`lychee`):** Verifies internal relative file links and public repository/deployment URLs (excluding `templates/` placeholders and LinkedIn's bot-blocking responses).
+- **Profile Integrity & Privacy Check:** Confirms required profile and CV files exist, catches unresolved `[TODO:]` markers in `profile/` or `resumes/`, and guards against accidental phone numbers or secret tokens.
 
 ## Commit Message Conventions
 

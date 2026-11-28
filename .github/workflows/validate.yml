@@ -1,0 +1,79 @@
+name: Validate Career Profile
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  markdown-lint:
+    name: Markdown Lint
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run markdownlint-cli2
+        uses: DavidAnson/markdownlint-cli2-action@v19
+
+  link-check:
+    name: Broken Link Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check Markdown links with lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: '--config .lychee.toml --no-progress "**/*.md"'
+          fail: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  profile-and-privacy-check:
+    name: Profile Integrity & Privacy Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify required profile and CV files exist
+        run: |
+          required_files=(
+            "profile/contact.md"
+            "profile/education.md"
+            "profile/skills.md"
+            "profile/projects.md"
+            "profile/certifications.md"
+            "profile/experience.md"
+            "profile/achievements.md"
+            "resumes/software-engineering/cv.md"
+            "resumes/ai-engineering/cv.md"
+            "resumes/devops-engineering/cv.md"
+          )
+          for file in "${required_files[@]}"; do
+            if [ ! -s "$file" ]; then
+              echo "Error: Required file missing or empty: $file"
+              exit 1
+            fi
+          done
+
+      - name: Ensure no unresolved TODO placeholders in profile or CVs
+        run: |
+          if grep -rnE '\[TODO:' profile/ resumes/; then
+            echo "Error: Unresolved [TODO:] placeholder found in profile/ or resumes/."
+            exit 1
+          fi
+
+      - name: Ensure no private phone numbers or common secret tokens are committed
+        run: |
+          if grep -rnE '(\+94[[:space:]]?[0-9]{2}|ghp_[A-Za-z0-9]{36}|AKIA[0-9A-Z]{16}|sk-[A-Za-z0-9]{20,})' profile/ resumes/ job-evaluations/ README.md changelog.md; then
+            echo "Error: Potential private phone number or secret token detected."
+            exit 1
+          fi
