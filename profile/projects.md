@@ -58,12 +58,12 @@
 - **Role / Type:** Team Project (4-person team; Infrastructure & Integration Owner)
 - **Dates:** 2026
 - **Target Tracks:** AI Engineering, DevOps, Software Engineering
-- **Tech Stack:** Python, FastAPI, XGBoost, LightGBM, Docker, GitHub Actions, Render
+- **Tech Stack:** Python, FastAPI, Docker, GitHub Actions, Render
 - **Evidence:**
   - Repository: https://github.com/hananmd/ML-opsidian-genesis
-- **Overview:** End-to-end machine learning pipeline serving XGBoost and LightGBM models through a containerized FastAPI service for the IEEE UCSC ML Competition 2026.
+- **Overview:** End-to-end machine learning serving pipeline packaging the team's tabular ML models behind a containerized FastAPI service for the IEEE UCSC ML Competition 2026.
 - **Key Contributions & Technical Details:**
-  - Collaborated in a four-person team on an end-to-end ML pipeline serving XGBoost and LightGBM models through a containerized FastAPI service.
+  - Collaborated in a four-person team on an end-to-end ML inference pipeline, integrating the team's tabular ML models into a containerized FastAPI serving API.
   - Owned infrastructure and integration: configured GitHub Actions CI/CD (linting, import checks, dependency caching) and automated Render deployment.
   - Maintained team code quality through a protected `main` branch and pull-request review workflow.
 

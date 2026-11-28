@@ -7,7 +7,7 @@
 - **Role:** Infrastructure & Integration Lead (4-person team)
 - **Relevant Tracks:** AI Engineering, DevOps, Software Engineering
 - **Evidence:** [ML Opsidian: Genesis Repository](https://github.com/hananmd/ML-opsidian-genesis)
-- **Summary:** Collaborated in a four-person team to build an end-to-end ML pipeline serving XGBoost/LightGBM models through a containerized FastAPI service, owning GitHub Actions CI/CD, Render deployment, and PR workflow integration.
+- **Summary:** Collaborated in a four-person team on an end-to-end ML serving pipeline for the team's tabular ML models, owning containerized FastAPI integration, GitHub Actions CI/CD, Render deployment, and PR workflow governance.
 
 ## Leadership & Community
 
