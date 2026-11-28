@@ -1,0 +1,22 @@
+# Lychee link checker configuration
+# Validates relative Markdown links and public repository / deployment URLs.
+
+# Exclude LinkedIn (returns HTTP 999 to automated CI runners) and template placeholders
+exclude = [
+  "^https://(www\\.)?linkedin\\.com/",
+  "example\\.com",
+  "your-handle",
+  "github\\.com/org/repo"
+]
+
+# Skip template files containing intentional placeholder URLs
+exclude_path = [
+  "templates"
+]
+
+# Accept 200/204 and tolerate transient 429 rate limits on external hosts
+accept = [200, 204, 429]
+
+max_retries = 2
+timeout = 20
+include_verbatim = false

@@ -1,0 +1,24 @@
+{
+  // Lightweight Markdown lint rules tailored for compact ATS-friendly CVs and tables
+  "config": {
+    "default": true,
+    "MD009": {
+      "br_spaces": 2
+    },
+    "MD013": false,
+    "MD022": false,
+    "MD024": {
+      "siblings_only": true
+    },
+    "MD032": false,
+    "MD033": false,
+    "MD034": false,
+    "MD036": false
+  },
+  "ignores": [
+    "**/private/**",
+    "**/*.private.md",
+    "**/*.local.md",
+    "node_modules/**"
+  ]
+}
